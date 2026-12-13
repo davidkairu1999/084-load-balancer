@@ -1,0 +1,381 @@
+{
+  "checks": {
+    "actual_counter_conservation": true,
+    "actual_round_robin_distribution": true,
+    "actual_slow_upstream_deadline": true,
+    "all_unavailable_is_explicit_503": true,
+    "automatic_re_admission_after_restart": true,
+    "health_removal_and_survivor_service": true,
+    "post_body_forwarded_unchanged": true,
+    "request_response_hop_headers_removed": true,
+    "three_independent_processes": true
+  },
+  "cleanup": {
+    "all_cleanup_attempts_succeeded": true,
+    "http_client_closed": true,
+    "owned_listeners_closed": true,
+    "owned_log_descriptors_closed": true,
+    "owned_processes_exited": true,
+    "owned_temporary_state_removed": true
+  },
+  "configuration": {
+    "health_interval_ms": 200,
+    "max_admitted": 8,
+    "probe_timeout_ms": 200,
+    "request_timeout_ms": 500,
+    "routing": "round_robin",
+    "upstream_slow_ms": 1000
+  },
+  "distribution": [
+    {
+      "generation_id": "c214a7b0503d4adc8b865731ab43c584",
+      "pid": 44016,
+      "status": 200,
+      "upstream_id": "upstream-a"
+    },
+    {
+      "generation_id": "48b95e842dbd469ca67bede65c264c1f",
+      "pid": 44023,
+      "status": 200,
+      "upstream_id": "upstream-b"
+    },
+    {
+      "generation_id": "c214a7b0503d4adc8b865731ab43c584",
+      "pid": 44016,
+      "status": 200,
+      "upstream_id": "upstream-a"
+    },
+    {
+      "generation_id": "48b95e842dbd469ca67bede65c264c1f",
+      "pid": 44023,
+      "status": 200,
+      "upstream_id": "upstream-b"
+    },
+    {
+      "generation_id": "c214a7b0503d4adc8b865731ab43c584",
+      "pid": 44016,
+      "status": 200,
+      "upstream_id": "upstream-a"
+    },
+    {
+      "generation_id": "48b95e842dbd469ca67bede65c264c1f",
+      "pid": 44023,
+      "status": 200,
+      "upstream_id": "upstream-b"
+    },
+    {
+      "generation_id": "c214a7b0503d4adc8b865731ab43c584",
+      "pid": 44016,
+      "status": 200,
+      "upstream_id": "upstream-a"
+    },
+    {
+      "generation_id": "48b95e842dbd469ca67bede65c264c1f",
+      "pid": 44023,
+      "status": 200,
+      "upstream_id": "upstream-b"
+    }
+  ],
+  "final_stats": {
+    "generation_id": "94794c37db8d425baa4a4289adb701f4",
+    "inflight": 0,
+    "max_inflight": 8,
+    "membership_sha256": "42775f0db09e92bf01c8d2c2e158836ad72b0e6841a72ced300d979083a63dec",
+    "outcomes": {
+      "bad_gateway": 0,
+      "busy": 0,
+      "completed": 17,
+      "disconnected": 0,
+      "internal_error": 0,
+      "no_healthy": 1,
+      "rejected": 0,
+      "timeout": 1
+    },
+    "pid": 44034,
+    "received": 19,
+    "upstreams": {
+      "upstream-a": {
+        "epoch": 2,
+        "ever_healthy": true,
+        "failed": 0,
+        "generation_id": "c214a7b0503d4adc8b865731ab43c584",
+        "healthy": false,
+        "last_error": "probe_failed",
+        "pid": 44016,
+        "probe_failures": 2,
+        "probe_successes": 12,
+        "probes": 14,
+        "recoveries": 0,
+        "selected": 11,
+        "succeeded": 11
+      },
+      "upstream-b": {
+        "epoch": 6,
+        "ever_healthy": true,
+        "failed": 1,
+        "generation_id": "86ce121f4cf34f80b6796d3f0805e6e0",
+        "healthy": false,
+        "last_error": "probe_failed",
+        "pid": 44090,
+        "probe_failures": 8,
+        "probe_successes": 6,
+        "probes": 14,
+        "recoveries": 2,
+        "selected": 7,
+        "succeeded": 6
+      }
+    }
+  },
+  "header_forwarding": {
+    "body": {
+      "body_sha256": "0162a4d078b5311e1902ef302c9c11be8e386ad992d90521f1fe1a3852f46096",
+      "generation_id": "c214a7b0503d4adc8b865731ab43c584",
+      "message": "synthetic forwarding proof",
+      "method": "POST",
+      "observed_headers": {
+        "host": "127.0.0.1:54881",
+        "x-client-end": "retained",
+        "x-client-hop": null,
+        "x-forwarded-for": null
+      },
+      "pid": 44016,
+      "upstream_id": "upstream-a"
+    },
+    "elapsed_seconds": 0.022679,
+    "headers": {
+      "via": "1.1 flowbalancer",
+      "x-upstream-end": "retained"
+    },
+    "status": 200
+  },
+  "initial_health": {
+    "proxy": {
+      "generation_id": "94794c37db8d425baa4a4289adb701f4",
+      "healthy_upstreams": [
+        "upstream-a",
+        "upstream-b"
+      ],
+      "pid": 44034,
+      "status": "ready"
+    },
+    "upstream-a": {
+      "generation_id": "c214a7b0503d4adc8b865731ab43c584",
+      "pid": 44016,
+      "status": "ready",
+      "upstream_id": "upstream-a"
+    },
+    "upstream-b": {
+      "generation_id": "48b95e842dbd469ca67bede65c264c1f",
+      "pid": 44023,
+      "status": "ready",
+      "upstream_id": "upstream-b"
+    }
+  },
+  "none_healthy": {
+    "healthy": [],
+    "upstreams": {
+      "upstream-a": {
+        "generation_id": "c214a7b0503d4adc8b865731ab43c584",
+        "healthy": false,
+        "pid": 44016,
+        "probe_failures": 2,
+        "recoveries": 0
+      },
+      "upstream-b": {
+        "generation_id": "86ce121f4cf34f80b6796d3f0805e6e0",
+        "healthy": false,
+        "pid": 44090,
+        "probe_failures": 8,
+        "recoveries": 2
+      }
+    }
+  },
+  "observed_seconds": 12.229891,
+  "platform": "macOS-26.7.4-arm64-arm-64bit",
+  "processes": [
+    {
+      "generation_id": "c214a7b0503d4adc8b865731ab43c584",
+      "name": "upstream-a",
+      "pid": 44016,
+      "url": "http://127.0.0.1:54881"
+    },
+    {
+      "generation_id": "48b95e842dbd469ca67bede65c264c1f",
+      "name": "upstream-b",
+      "pid": 44023,
+      "url": "http://127.0.0.1:54885"
+    },
+    {
+      "generation_id": "94794c37db8d425baa4a4289adb701f4",
+      "name": "proxy",
+      "pid": 44034,
+      "url": "http://127.0.0.1:54889"
+    },
+    {
+      "generation_id": "86ce121f4cf34f80b6796d3f0805e6e0",
+      "name": "upstream-b",
+      "pid": 44090,
+      "url": "http://127.0.0.1:54885"
+    }
+  ],
+  "python": "3.12.2",
+  "recovered": {
+    "healthy": [
+      "upstream-a",
+      "upstream-b"
+    ],
+    "upstreams": {
+      "upstream-a": {
+        "generation_id": "c214a7b0503d4adc8b865731ab43c584",
+        "healthy": true,
+        "pid": 44016,
+        "probe_failures": 0,
+        "recoveries": 0
+      },
+      "upstream-b": {
+        "generation_id": "86ce121f4cf34f80b6796d3f0805e6e0",
+        "healthy": true,
+        "pid": 44090,
+        "probe_failures": 7,
+        "recoveries": 2
+      }
+    }
+  },
+  "recovery_responses": [
+    {
+      "generation_id": "86ce121f4cf34f80b6796d3f0805e6e0",
+      "status": 200,
+      "upstream_id": "upstream-b"
+    },
+    {
+      "generation_id": "c214a7b0503d4adc8b865731ab43c584",
+      "status": 200,
+      "upstream_id": "upstream-a"
+    },
+    {
+      "generation_id": "86ce121f4cf34f80b6796d3f0805e6e0",
+      "status": 200,
+      "upstream_id": "upstream-b"
+    },
+    {
+      "generation_id": "c214a7b0503d4adc8b865731ab43c584",
+      "status": 200,
+      "upstream_id": "upstream-a"
+    }
+  ],
+  "removed_b": {
+    "healthy": [
+      "upstream-a"
+    ],
+    "upstreams": {
+      "upstream-a": {
+        "generation_id": "c214a7b0503d4adc8b865731ab43c584",
+        "healthy": true,
+        "pid": 44016,
+        "probe_failures": 0,
+        "recoveries": 0
+      },
+      "upstream-b": {
+        "generation_id": "48b95e842dbd469ca67bede65c264c1f",
+        "healthy": false,
+        "pid": 44023,
+        "probe_failures": 1,
+        "recoveries": 1
+      }
+    }
+  },
+  "restart_b": {
+    "generation_id": "86ce121f4cf34f80b6796d3f0805e6e0",
+    "pid": 44090,
+    "status": "ready",
+    "upstream_id": "upstream-b"
+  },
+  "retained_child_logs": {
+    "proxy-1.log": {
+      "observed_bytes": 355,
+      "retained_bytes": 355,
+      "sha256": "d9a3951625f76120df3ff2dc9c75ce3955d2fedbcd152fd1b27cd353eaa60b70",
+      "truncated": false
+    },
+    "upstream-a-1.log": {
+      "observed_bytes": 355,
+      "retained_bytes": 355,
+      "sha256": "e8bc2871da8612b4954fa5fd4267d7063d40a59e8467a9d1094895d94a023b67",
+      "truncated": false
+    },
+    "upstream-b-1.log": {
+      "observed_bytes": 430,
+      "retained_bytes": 430,
+      "sha256": "62e4f6f4b40fca3ff426acef2220d17ace6c036431aa82ed1e03f4c8ea965c3f",
+      "truncated": false
+    },
+    "upstream-b-2.log": {
+      "observed_bytes": 355,
+      "retained_bytes": 355,
+      "sha256": "6f5b28293c32c96532b39421f455dbc05a68d1dfb552c04675c28e21e48862f3",
+      "truncated": false
+    }
+  },
+  "runtime_kind": "two independent upstream processes plus reverse proxy; actual HTTP",
+  "stage": "scenarios_passed",
+  "status": "PASS",
+  "stopped_b": {
+    "exit_code": -15,
+    "name": "upstream-b",
+    "pid": 44023
+  },
+  "stopped_final": [
+    {
+      "exit_code": -15,
+      "name": "upstream-a",
+      "pid": 44016
+    },
+    {
+      "exit_code": -15,
+      "name": "upstream-b",
+      "pid": 44090
+    }
+  ],
+  "survivor_responses": [
+    {
+      "status": 200,
+      "upstream_id": "upstream-a"
+    },
+    {
+      "status": 200,
+      "upstream_id": "upstream-a"
+    },
+    {
+      "status": 200,
+      "upstream_id": "upstream-a"
+    },
+    {
+      "status": 200,
+      "upstream_id": "upstream-a"
+    }
+  ],
+  "timeout": {
+    "body": {
+      "error": {
+        "code": "request_timeout",
+        "elapsed_seconds": 0.6028813750017434,
+        "upstream_id": "upstream-b"
+      }
+    },
+    "elapsed_seconds": 0.62244,
+    "headers": {},
+    "status": 504
+  },
+  "unavailable": {
+    "body": {
+      "error": {
+        "code": "no_healthy_upstreams",
+        "elapsed_seconds": 0.00046150002162903547,
+        "upstream_id": null
+      }
+    },
+    "elapsed_seconds": 0.004533,
+    "headers": {},
+    "status": 503
+  }
+}
